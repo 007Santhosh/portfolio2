@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      background: #f4f4f4;
+    }
+
+    .container {
+  display: flex;
+  min-height: 100vh;
+}
+    /* Navigation Bar */
+    nav {
+      background: #444;
+      text-align: center;
+      padding: 0.8rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00aced;
+    }
+
+    /* Header Section */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color:#be0ee2;
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #00aced;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin: 10px 0 5px;
+      color: #ffffff;
+    }
+
+    header p {
+      font-size: 16px;
+      color: #ffffff;
+    }
+    /* About Section Styling */
+#about {
+  border: 2px solid black;
+  
+  color: black;
+  background-color: #d98fe8; /* Optional: dark background for contrast */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+  min-height: 100vh;
+  min-width: 220vh;
+  box-sizing: border-box;
+  
+}
+#about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 1.1rem;
+  max-width: 500px;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+
+/* project Section Styling */
+#projects {
+  border: 2px solid black;
+ 
+  color: black;
+  background-color: #d98fe8; /* Optional: dark background for contrast */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+ min-width: 210vh;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+#projects h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  
+}
+#projects .project {
+  background: white;
+  border-radius: 30px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 4px solid #00aced;
+  text-align: center;
+  max-width: 600px;
+}
+.project-links {
+  margin-top: 10px;
+}
+
+
+.project-links a {
+  display: inline-block;
+  margin-right: 10px;
+  background: #333;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.project-links a:hover {
+  background: #222020;
+}
+#projects p {
+  font-size: 1.1rem;
+  max-width: 500px;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+    /* Section Styles */
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .project {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-left: 4px solid #00aced;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+
+    /* contact Section Styling */
+#contact {
+  border: 2px solid black;
+ 
+  color: black;
+  background-color:#d98fe8; /* Optional: dark background for contrast */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+  min-height: 100vh;
+  min-width: 210vh;
+  box-sizing: border-box;
+}
+#contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+#contact p {
+  font-size: 1.1rem;
+  max-width: 500px;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 26px;
+      }
+
+      .profile-img {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+     <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header with Profile -->
+  <header id="home">
+    <img src="img.jpg" alt="Profile Picture" class="profile-img">
+    <h1>R SANTHOSH KUMAR</h1>
+    <p>Frontend Developer | UI/UX Designer </p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm a Frontend Developer with a strong interest in creating clean, responsive, and user-focused web applications.  
+    I work with HTML, CSS, and JavaScript to bring designs to life in the browser.  
+    I enjoy building modern, mobile-friendly interfaces that not only look great but also perform well.  
+    I'm comfortable using tools like React, Git, and Visual Studio Code in my workflow.  
+    My goal is to create seamless user experiences through well-structured and maintainable code.  
+    I pay attention to detail and always strive for pixel-perfect results.  
+    Whether it's building a personal project or contributing to a team, I take pride in my work.  
+    I'm continuously learning and keeping up with the latest trends in frontend development.
+  </p></p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>vechile-booking app</h3>
+      <p>Vehicle Booking App is a responsive web application built with React JS, HTML, and CSS.
+It allows users to browse available vehicles, select dates, and make online bookings seamlessly.</p>
+      <p><strong>Tech:</strong> HTML, CSS, JavaScript,React Js</p>
+      <div class="project-links"> 
+        <a href="https://007santhosh.github.io/booking-vechile/" target="_blank">GitHub live Link</a>
+      </div>
+    </div>
+    <div class="project">
+      <h3>Typing Test</h3>
+      <p>Test your typing speed and accuracy in real-time! Type the given
+         text as fast as you can without making mistakes. Track your words
+         per minute and improve your typing skills with every try.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript,React Js</p>
+      <div class="project-links"> 
+        <a href="https://007santhosh.github.io/typing-two/" target="_blank">GitHub live Link</a>
+      </div>
+    </div>
+     <div class="project">
+      <h3>Login</h3>
+      <p>Log in to start your typing journey! Track your progress, 
+        view your past scores, and challenge yourself 
+        to improve your speed and accuracy each day.</p>
+         <p><strong>Tech:</strong> HTML, CSS,JavaScript</p>
+      <div class="project-links"> 
+        <a href="https://007santhosh.github.io/mg-login/" target="_blank">GitHub live Link</a>
+      </div>
+    </div>
+    
+  </section>
+
+<!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+          <p>
+            <p>Email: </p><a href="rsanthoshkumar754@gmail.com" target="_blank" rel="noopener noreferrer">
+  rsanthoshkumar754@gmail.com
+</a>
+<p>
+
+  Phone : 6369241809</br>
+  Location:Vandalur,Chennai.
+</p> 
+    
+<h1>Social Links</h1></br>
+<p>
+  <p>Github Link:</p><a href=" https://github.com/007Santhosh" target="_blank" rel="noopener noreferrer">
+   https://github.com/007Santhosh
+
+</a>
+   
+
+   </p>
+
+      </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
